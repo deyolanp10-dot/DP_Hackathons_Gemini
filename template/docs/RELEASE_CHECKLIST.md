@@ -4,7 +4,7 @@ Submit at least {{BUFFER_HOURS}} hours before {{DEADLINE}}.
 
 ## Safe to publish
 
-- [ ] From the repo root, `scripts/check-public.sh entries/<event>-<project>` passes
+- [ ] From the template repo, `scripts/check-public.sh ../<event>-<project>` passes
 - [ ] Commit history checked too (for example with `gitleaks`); the script reads current files only
 - [ ] Screenshots, video, PDFs and notebook outputs checked by eye
 - [ ] No private product code, names, data or plans
@@ -28,7 +28,7 @@ Submit at least {{BUFFER_HOURS}} hours before {{DEADLINE}}.
 
 ## Submit
 
-- [ ] Submitted commit tagged: `git tag <event>-submission && git push origin <event>-submission`
+- [ ] Submitted commit tagged: `git tag submission && git push origin submission`
 - [ ] Form submitted, not left as a draft
-- [ ] Confirmation saved outside this repo
+- [ ] Confirmation saved outside the repo
 - [ ] Submitted version left unchanged until judging ends, unless the rules allow edits

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Check that an entry is safe to publish. Prints file:line only, never the match.
-# Usage: scripts/check-public.sh entries/<event>-<project>
+# Usage: scripts/check-public.sh ../<event>-<project>
 # Reads current text files that git tracks or would add. Does not read git
 # history, images, PDFs or archive contents.
 set -euo pipefail
